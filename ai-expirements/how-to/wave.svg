@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2=".88" y2="1"><stop stop-color="#dff9ff"/><stop offset=".35" stop-color="#b4daff"/><stop offset=".73" stop-color="#afacfe"/><stop offset="1" stop-color="#ffc8ed"/></linearGradient>
+<linearGradient id="a" x1=".23" y1="0" x2=".8" y2=".9"><stop stop-color="#72caff"/><stop offset=".3" stop-color="#b6faff"/><stop offset=".48" stop-color="#f3ffff"/><stop offset=".54" stop-color="#8cdfff"/><stop offset=".77" stop-color="#6684f6"/><stop offset="1" stop-color="#ab83ff"/></linearGradient>
+<linearGradient id="b" x1=".15" y1="1" x2=".85" y2="0"><stop stop-color="#1857df"/><stop offset=".26" stop-color="#51afff"/><stop offset=".45" stop-color="#baf6ff"/><stop offset=".67" stop-color="#dacaff"/><stop offset="1" stop-color="#7b80f7"/></linearGradient>
+<linearGradient id="c" x1="0" y1=".7" x2=".9" y2=".23"><stop stop-color="#b9feff"/><stop offset=".3" stop-color="#6997f7"/><stop offset=".64" stop-color="#4e57d7"/><stop offset=".9" stop-color="#bf97ff"/><stop offset="1" stop-color="#ffe4f7"/></linearGradient>
+<filter id="blur" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="42"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1600" height="1100" fill="url(#sky)"/>
+<ellipse cx="350" cy="390" rx="505" ry="388" fill="#e8f6ff" filter="url(#blur)"/>
+<path d="M600 -100Q950 180 1220 100T1740 260V-100" fill="url(#a)"/>
+<path d="M-50 460C290 1120 736 700 1000 345S1350 32 1690 20V1200H-50Z" fill="url(#a)" stroke="#ffffff99" stroke-width="3"/>
+<path d="M-60 605C500 1180 776 422 1100 370S1440 200 1700 20V1200H-60" fill="url(#b)"/>
+<path d="M-50 962C700 729 1045 931 1330 375Q1450 172 1700 181V1200H-50" fill="url(#c)"/>
+<path d="M-100 1010C755 651 1100 1185 1460 523T1780 625V1300H-100" fill="url(#b)" stroke="#fff9" stroke-width="4"/>
+<path d="M-100 1190Q530 820 1080 968T1700 420V1200Z" fill="url(#c)"/>
+<path d="M-80 1070C590 720 971 1270 1530 543" stroke="#f8fcff" stroke-width="27" fill="none" opacity=".45" filter="url(#blur)"/>
+</svg>

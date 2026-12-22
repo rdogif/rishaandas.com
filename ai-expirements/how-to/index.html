@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How To · AI Experiments</title>
+<meta name="description" content="Teach Replit Agent to build a website and add it to your launcher from a single request.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="copy.js"></script>
+<script defer src="guide.js"></script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<header>
+<a class="glass back" href="../"><i data-icon="chevron-left"></i> AI Experiments</a>
+<div class="tools"><a class="glass" href="https://replit.com/" target="_blank" rel="noopener">Open Replit <i data-icon="arrow-up-right"></i></a><button id="theme" class="glass" aria-label="Toggle dark mode"><i data-icon="moon"></i></button></div>
+</header>
+<main>
+<section class="intro">
+<div class="appicon"><i data-icon="wand-sparkles"></i></div>
+<h1>How To</h1>
+<p>Teach Replit Agent to build a site and add it to your launcher in one sentence.</p>
+<nav aria-label="Guide steps">
+<button data-step="0"><i data-icon="blocks"></i><span>Set up your launcher</span><b>01</b></button>
+<button data-step="1"><i data-icon="square-pen"></i><span>Describe your site</span><b>02</b></button>
+<button data-step="2"><i data-icon="rocket"></i><span>Check &amp; publish</span><b>03</b></button>
+</nav>
+</section>
+<section class="glass panel" aria-label="Instructions">
+<div class="top"><span id="number">Step 1 of 3</span><div id="meter"><b></b><b></b><b></b></div></div>
+<div id="view">
+<section id="setup">
+<h2>One-time setup</h2>
+<p>Open your launcher project in Replit, or start a new web app. Pick your starting point and paste the prompt into Agent.</p>
+<div class="segments"><button id="new" aria-pressed="true">New launcher</button><button id="existing" aria-pressed="false">Existing launcher</button></div>
+</section>
+<section id="build" hidden>
+<h2>What should it make?</h2>
+<p>Stay in the same Replit project. Type an idea or use your keyboard’s dictation button, then send the sentence below to Agent.</p>
+<label for="idea">Your idea</label>
+<textarea id="idea" maxlength="700" rows="3" placeholder="a stargazing guide with a map of the night sky"></textarea>
+<div class="examples"><button>Star map</button><button>Beat pad</button><button>Photo journal</button></div>
+</section>
+<section id="publish" hidden>
+<h2>Take it live</h2>
+<p>Open Preview in Replit. Tick off each check as you go.</p>
+<div class="checks">
+<label><input type="checkbox">The new tile opens the right site.</label>
+<label><input type="checkbox">Refresh works on the new page.</label>
+<label><input type="checkbox">Back to launcher works on mobile.</label>
+<label><input type="checkbox">Older experiments still open.</label>
+</div>
+<p id="advice" aria-live="polite"></p>
+</section>
+<div class="prompt">
+<div class="row"><label for="text" id="caption">Setup prompt</label><button id="reset" aria-label="Restore generated prompt" title="Restore generated prompt"><i data-icon="refresh-cw"></i></button></div>
+<textarea id="text" spellcheck="false" rows="7"></textarea>
+<clipboard-copy for="text" id="copy" role="button" tabindex="0"><i data-icon="copy"></i><span aria-live="polite">Copy prompt</span></clipboard-copy>
+</div>
+</div>
+<div class="bottom"><button id="previous">Back</button><span id="note">Run once per project</span><button id="next">Next <i data-icon="arrow-right"></i></button></div>
+</section>
+</main>
+<footer><details class="glass"><summary>How does one sentence work?</summary><p>Replit Agent reads the <code>replit.md</code> file in your project root. The setup prompt saves your launcher rules there. Once Agent has done that, you can simply say “Make a beat pad and add it to my launcher.”</p><p>If the rules seem to be missing, ask Agent to read <code>replit.md</code> and show you the launcher section. Keep using the same project. This page prepares prompts locally. You send them in Replit.</p><a href="https://docs.replit.com/features/project-setup/replit-dot-md" target="_blank" rel="noopener">Project instructions ↗</a> · <a href="https://docs.replit.com/learn/projects-and-artifacts/replit-deployments" target="_blank" rel="noopener">Publishing guide ↗</a></details></footer>
+</body></html>

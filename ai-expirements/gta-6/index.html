@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Leonida — A Grand Theft Auto VI Field Guide</title>
+<link rel=stylesheet href=leaflet.css><link rel=stylesheet href=swiper-bundle.min.css><link rel=stylesheet href=photoswipe.css><link rel=stylesheet href=style.css>
+<script src=leaflet.js></script><script src=swiper-bundle.min.js></script><script src=photoswipe.umd.min.js></script><link rel="stylesheet" href="phone.css"></head>
+<body id=top>
+<header><a href="#top" class=logo><i>VI</i> LEONIDA</a><nav><a href="#atlas">Map</a><a href="#people">Characters</a><a href="#photos">Gallery</a><a href="#trailers">Trailers</a></nav><div class=tools><button id=theme aria-label="Toggle night mode"></button><a id=saved href="#photos">♡ Saved (0)</a><button id=openPhone aria-label="Open phone"><i data-lucide="smartphone"></i><span>Phone</span></button></div></header>
+<main>
+<section class="swiper hero"><div class=swiper-wrapper id=slides></div>
+<div class=heroFoot><div class=arrows><button aria-label="Previous feature" id=back>←</button><button aria-label="Next feature" id=next>→</button><b id=num>01</b> / 04</div><div id=thumbs></div></div></section>
+<aside id=radio><button id=stationLogo aria-label="Open radio tuner"><i data-lucide="radio"></i><b>LEONIDA FM</b></button><div id=now><strong id=station></strong><span id=track></span></div><div id=wave></div><div class=transport><button id=prevFM aria-label="Previous station"><i data-lucide="skip-back"></i></button><button id=playFM aria-label="Play radio"></button><button id=nextFM aria-label="Next station"><i data-lucide="skip-forward"></i></button></div><input id=volume type=range min=0 max=100 value=55 aria-label="Volume"></aside>
+<audio id=music loop preload=none></audio>
+<section id=atlas class=paper>
+<div class=head><div><label>01 &nbsp; / &nbsp; SIX REGIONS</label><h2>Across Leonida</h2></div><small>Illustrated map · Approximate locations</small></div>
+<div class=trail><div><b>Postcard hunt</b> <span id=progress></span><br><span id=hint></span></div><div><button id=find class=link>Show clue</button> &nbsp; <button class=link id=album>Collection ↗</button></div></div><div class=layout><div id=map></div><div class=details><div id=location></div><div class=arrows><button id=prevLoc aria-label="Previous region">←</button><button id=nextLoc aria-label="Next region">→</button><span id=locNum></span></div></div></div>
+</section>
+<section id=people><div class=head><div><label>02 &nbsp; / &nbsp; CHARACTER FILES</label><h2>Who's who</h2></div><div class=arrows><button id=prevChar aria-label="Previous character">←</button><button id=nextChar aria-label="Next character">→</button></div></div>
+<div class=cast><div id=roster></div><article id=bio></article></div></section>
+<section id=photos class=paper><div class=head><div><label>03 &nbsp; / &nbsp; PHOTO ARCHIVE</label><h2>The contact sheet</h2></div><span id=total></span></div>
+<div class=filters><div id=tabs></div><select id=subject aria-label="Filter by subject"></select></div><div id=grid></div><button id=more class=cta>Load more ↓</button></section>
+<section id=trailers><label>04 &nbsp; / &nbsp; ROCKSTAR GAMES</label><h2>Trailer room</h2>
+<div class=films><a href="https://www.youtube.com/watch?v=VQRLujxTm3c" target=_blank rel=noopener><img loading=lazy src="trailer-2.jpg" alt=""><span>▶ &nbsp; Trailer 2 ↗</span></a><a href="https://www.youtube.com/watch?v=QdBZY2fkU-0" target=_blank rel=noopener><img loading=lazy src="trailer-1.jpg" alt=""><span>▶ &nbsp; Trailer 1 ↗</span></a></div><small>Watch on YouTube</small></section>
+</main>
+<footer><a class=logo href="#top"><i>VI</i> LEONIDA</a><small>Independent GTA VI fan guide. Screenshots © <a href="https://www.rockstargames.com/VI/">Rockstar Games ↗</a></small><a href="#top">Back to top ↑</a></footer>
+<div id=phoneLayer hidden><div role="dialog" aria-modal="true" id=phone aria-label="Leonida phone"><div class=status><span id=clock></span><span class=notch></span><span>5G ▰</span></div><div class=bar><button id=home aria-label="Phone home"><i data-lucide="grid-2x2"></i></button><b id=appName>Leonida</b><button id=closePhone aria-label="Close phone"><i data-lucide="x"></i></button></div><div id=screen></div><button id=base aria-label="Return to phone home"></button></div></div>
+<div id=toast role=status></div>
+<script src=gsap.min.js></script><script src=lucide.min.js></script><script src=app.js></script><script src=phone.js></script></body></html>
+
+

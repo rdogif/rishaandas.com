@@ -30,13 +30,19 @@ label{font-size:14px}
 #play{background:#91efde;color:#092320;font-weight:650}
 p{color:#aab2ca;line-height:1.5;font-size:14px;margin-bottom:0}
 @media(max-width:820px){main{display:block}section{height:59svh;min-height:390px;margin:18px 0}aside{margin-bottom:22px}footer{font-size:11px}}
+
+.modes{display:flex;gap:5px;padding:4px;border-radius:13px;background:#070910;margin:8px 0 18px}
+.modes button{flex:1;background:transparent;border:0;color:#bac1d9;font-weight:600}
+.modes [aria-pressed=true]{background:#353254;color:#fff}
 </style>
 <header><a href="../index.html">← AI Experiments</a><button id="save">↓ Save PNG</button></header>
 <main>
-<section><canvas aria-label="Interactive 3D orbit" tabindex="0"></canvas>
+<section><canvas aria-label="Interactive orbit" tabindex="0"></canvas>
 <div class="top"><small>CHAOS LAB &nbsp; / &nbsp; 01</small><h1>Strange Attractors</h1></div>
 <footer><span>Drag to rotate · Scroll or pinch to zoom</span><output id="scale"></output></footer></section>
 <aside>
+<small>DIMENSIONS</small>
+<div class="modes" role="group" aria-label="Dimensions"><button id="xy" aria-pressed="false">2D · XY</button><button id="xyz" aria-pressed="true">3D · XYZ</button></div>
 <small>DYNAMICAL SYSTEM</small>
 <select id="system" aria-label="Dynamical system"><option>Lorenz</option><option>Rössler</option><option>Thomas</option><option>Aizawa</option></select>
 <pre></pre>
@@ -50,4 +56,3 @@ p{color:#aab2ca;line-height:1.5;font-size:14px;margin-bottom:0}
 <p id="note"></p>
 </aside></main>
 <script src="flow.js"></script></html>
-
